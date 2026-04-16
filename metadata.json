@@ -1,0 +1,7 @@
+{
+  "name": "Sentinel - Multilingual Cyberbullying Detection",
+  "description": "A high-performance ML dashboard for detecting multi-class, multilingual cyberbullying using XLM-RoBERTa transformer architectures.",
+  "requestFramePermissions": [],
+  "C7": [],
+  "aq": []
+}
